@@ -4,6 +4,9 @@
 
 **[View Full Project on Kaggle](https://www.kaggle.com/code/dimanazli/analyzing-students-mental-health)**
 
+<img width="945" height="522" alt="__results___1_0" src="https://github.com/user-attachments/assets/7d0e480a-7069-4850-af19-c90e4d51c4ac" />
+
+
 ## Project Overview
 
 This project explores students' mental health at a Japanese international university, using survey data collected in 2018.
@@ -48,13 +51,19 @@ Key findings include:
 ## Visualizations
 
 ### Social Connectedness vs. Depression
-![Social Connectedness vs Depression](charts/social_connectedness_vs_depression.png)
+
+<img width="890" height="590" alt="__results___23_0" src="https://github.com/user-attachments/assets/6b4c755e-648f-4442-a35f-c88d6b1cc71d" />
+
 
 ### Acculturative Stress vs. Depression
-![Acculturative Stress vs Depression](charts/acculturative_stress_vs_depression.png)
+
+<img width="889" height="590" alt="__results___26_0 (1)" src="https://github.com/user-attachments/assets/f4c70ed0-9560-4565-a10d-5d82547643dd" />
+
 
 ### Correlation Between Mental Health Indicators
-![Mental Health Correlation Heatmap](charts/mental_health_correlation_heatmap.png)
+
+<img width="756" height="590" alt="__results___35_0" src="https://github.com/user-attachments/assets/b0719b05-2b57-4c11-9e32-fbe952c16bcd" />
+
 
 ## Limitations
 
