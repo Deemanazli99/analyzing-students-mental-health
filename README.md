@@ -17,7 +17,7 @@ Building on the original DataCamp project, the analysis investigates the relatio
 
 ## Dataset
 
-The Students' Mental Health Dataset contains 286 student records and 50 variables, covering students' backgrounds, academic information, and mental health indicators.
+The Students' Mental Health Dataset contains 286 student records and 50 variables, covering students' backgrounds, academic information, and mental health indicators. After removing 23 empty or duplicate rows, 263 students remain for the analysis.
 
 Key variables include:
 - `inter_dom`: Student type (international or domestic).
@@ -42,11 +42,12 @@ The analysis examines mental health indicators across different lengths of stay,
 
 Key findings include:
 
-- Stronger social connectedness was associated with lower depression scores (correlation: -0.55).
-- Higher acculturative stress was associated with higher depression scores (correlation: 0.39).
-- Social connectedness and acculturative stress showed a negative association (correlation: -0.56).
-- Domestic students showed a slightly higher median depression score than international students, although the distributions overlapped considerably.
-- Depression scores varied across length-of-stay groups, but the small sample sizes in some groups limit interpretation.
+-Stronger social connectedness was associated with lower depression scores (correlation: -0.56).
+-Higher acculturative stress was associated with higher depression scores (correlation: 0.40).
+-Social connectedness and acculturative stress showed a negative association (correlation: -0.56).
+-Domestic students showed a slightly higher median depression score than international students, although the distributions overlapped considerably.
+-Among international students with 1 to 4 years of stay, average depression scores rose slightly from the first to the third year and fell in the fourth. Groups with five or more years contain only one to three students each, so no reliable pattern can be identified for them.
+
 
 ## Visualizations
 
