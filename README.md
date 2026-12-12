@@ -71,5 +71,7 @@ Key findings include:
 The dataset represents students from a single university, and the uneven distribution of international students across length-of-stay groups limits the reliability of some comparisons. Additionally, the observational nature of the survey does not establish causal relationships.
 
 ---
+## Project Notebook
 
 **For the complete SQL queries, data exploration, visualizations, detailed interpretations, and conclusions, visit the [full Kaggle notebook](https://www.kaggle.com/code/dimanazli/analyzing-students-mental-health).**
+- The notebook is also in this repository: analyzing-students-mental-health.ipynb
